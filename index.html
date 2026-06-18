@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Creative Developer & Software Engineer</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Alex Morgan, a creative Full-Stack Developer specializing in crafting modern, high-performance, and visually stunning web applications.">
+    <meta name="keywords" content="Developer Portfolio, Full-Stack Engineer, Web Design, JavaScript, React, Node.js, Creative Coding">
+    <meta name="author" content="Alex Morgan">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-mode">
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar" id="navbar">
+            <a href="#hero" class="nav-logo" aria-label="Alex Morgan Portfolio Home">
+                <span class="logo-accent">&lt;</span>Alex<span class="logo-accent">.M/&gt;</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light and dark theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section section-padding">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tagline">
+                        <span class="tagline-pulse"></span>
+                        <span class="tagline-text">Available for freelance & full-time roles</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Alex Morgan</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span id="typed-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        An engineering generalist who crafts high-performance web systems and designs immersive digital interfaces. Blending clean architectural code with artistic, human-centered UI design.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Let's Connect</span>
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Graphic Illustration -->
+                <div class="hero-illustration">
+                    <div class="cube-wrapper">
+                        <div class="glass-cube">
+                            <div class="cube-face face-front"></div>
+                            <div class="cube-face face-back"></div>
+                            <div class="cube-face face-right"></div>
+                            <div class="cube-face face-left"></div>
+                            <div class="cube-face face-top"></div>
+                            <div class="cube-face face-bottom"></div>
+                        </div>
+                        <div class="cube-shadow"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow-down">
+                    <i data-lucide="chevrons-down"></i>
+                </span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image-wrapper">
+                        <div class="glass-card portrait-card">
+                            <div class="portrait-frame">
+                                <!-- Modern developer avatar graphic using inline SVG representation of custom artwork -->
+                                <svg class="avatar-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="var(--primary-glow)" />
+                                            <stop offset="100%" stop-color="var(--secondary-glow)" />
+                                        </linearGradient>
+                                        <linearGradient id="faceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#2a2e3d" />
+                                            <stop offset="100%" stop-color="#151821" />
+                                        </linearGradient>
+                                    </defs>
+                                    <circle cx="100" cy="100" r="95" fill="url(#avatarGrad)" opacity="0.1" stroke="url(#avatarGrad)" stroke-width="2"/>
+                                    <!-- Stylized abstract shape for face/head -->
+                                    <path d="M 60,130 C 60,80 140,80 140,130 C 140,165 60,165 60,130 Z" fill="url(#avatarGrad)" opacity="0.6"/>
+                                    <!-- Tech glasses -->
+                                    <rect x="70" y="90" width="25" height="15" rx="5" fill="none" stroke="var(--primary-color)" stroke-width="3"/>
+                                    <rect x="105" y="90" width="25" height="15" rx="5" fill="none" stroke="var(--primary-color)" stroke-width="3"/>
+                                    <line x1="95" y1="97" x2="105" y2="97" stroke="var(--primary-color)" stroke-width="3"/>
+                                    <!-- Abstract code nodes around avatar -->
+                                    <circle cx="45" cy="70" r="6" fill="var(--primary-color)" />
+                                    <line x1="45" y1="70" x2="75" y2="90" stroke="var(--primary-color)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                                    <circle cx="155" cy="75" r="8" fill="var(--secondary-color)" />
+                                    <line x1="155" y1="75" x2="125" y2="90" stroke="var(--secondary-color)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                                </svg>
+                            </div>
+                            <div class="stats-badge">
+                                <span class="badge-num">4+</span>
+                                <span class="badge-lbl">Years Experience</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-info">
+                        <h3 class="about-greeting">Designing and building interfaces that feel alive.</h3>
+                        <p class="about-text">
+                            Hello! I'm Alex Morgan, a full-stack engineer and UI enthusiast. My journey into coding began at the intersection of logic and creativity, prompting me to design systems that are both architecturally robust and visually compelling.
+                        </p>
+                        <p class="about-text">
+                            Today, I specialize in building web applications with cutting-edge frontend technologies integrated with scalable cloud backends. I focus on creating responsive structures, optimized asset delivery, and intuitive interactive designs.
+                        </p>
+
+                        <!-- Code Editor Highlight Widget -->
+                        <div class="code-widget glass-card">
+                            <div class="code-widget-header">
+                                <div class="window-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </div>
+                                <span class="window-title">developer.js</span>
+                            </div>
+                            <div class="code-widget-body">
+                                <pre><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">'Alex Morgan'</span>,
+  role: <span class="code-string">'Full Stack Developer'</span>,
+  passion: <span class="code-string">'Building high-performance UI & Cloud APIs'</span>,
+  skills: [<span class="code-string">'JS'</span>, <span class="code-string">'TS'</span>, <span class="code-string">'React'</span>, <span class="code-string">'Node'</span>, <span class="code-string">'Python'</span>, <span class="code-string">'Docker'</span>],
+  hireable: <span class="code-boolean">true</span>
+};</code></pre>
+                            </div>
+                        </div>
+
+                        <!-- Core Stats Grid -->
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-wrapper">
+                                    <i data-lucide="check-square"></i>
+                                </div>
+                                <div>
+                                    <span class="stat-count">25+</span>
+                                    <span class="stat-label">Projects Completed</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-wrapper">
+                                    <i data-lucide="zap"></i>
+                                </div>
+                                <div>
+                                    <span class="stat-count">99%</span>
+                                    <span class="stat-label">Uptime Architecture</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Proficiencies</span>
+                    <h2 class="section-title">My Toolbox</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend Skills Card -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <div class="skill-icon-box skill-blue">
+                                <i data-lucide="layout"></i>
+                            </div>
+                            <h3>Frontend</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>HTML5 / CSS3 / Sass</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 95%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>JavaScript (ES6+) / TypeScript</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>React.js / Next.js</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 88%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend & DB Card -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <div class="skill-icon-box skill-purple">
+                                <i data-lucide="server"></i>
+                            </div>
+                            <h3>Backend & Database</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>Node.js / Express</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Python / Django / FastAPIs</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>PostgreSQL / MongoDB / Redis</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 82%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- DevOps & Cloud Card -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <div class="skill-icon-box skill-green">
+                                <i data-lucide="cloud"></i>
+                            </div>
+                            <h3>Cloud & DevOps</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>AWS (S3, EC2, Lambda)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Docker & Kubernetes</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 75%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>CI/CD (GitHub Actions, Jenkins)</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 82%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Interactive Tech Badge Carousel -->
+                <div class="tech-marquee-container">
+                    <div class="tech-marquee">
+                        <div class="marquee-track">
+                            <!-- Duplicate items for seamless continuous looping -->
+                            <span>Git</span>
+                            <span>GraphQL</span>
+                            <span>REST APIs</span>
+                            <span>TailwindCSS</span>
+                            <span>Linux</span>
+                            <span>Webpack</span>
+                            <span>Figma</span>
+                            <span>Vercel</span>
+                            <span>Firebase</span>
+                            <!-- Duplicated items -->
+                            <span>Git</span>
+                            <span>GraphQL</span>
+                            <span>REST APIs</span>
+                            <span>TailwindCSS</span>
+                            <span>Linux</span>
+                            <span>Webpack</span>
+                            <span>Figma</span>
+                            <span>Vercel</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Featured Work</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-category="fullstack">
+                        <div class="project-img-wrapper">
+                            <!-- Visual Graphic using relative SVG container for visual excellence -->
+                            <div class="project-placeholder p-gradient-1">
+                                <i data-lucide="activity" class="placeholder-icon"></i>
+                                <span class="placeholder-text">ApexHealth Platform</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Full-Stack Development</span>
+                            <h3 class="project-card-title">ApexHealth AI Telehealth</h3>
+                            <p class="project-description">
+                                A comprehensive telemedicine SaaS application incorporating AI diagnosis hints, live WebRTC video consultation sessions, and encrypted document sharing.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">WebRTC</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View ApexHealth code on GitHub">
+                                    <i data-lucide="github"></i> Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Live Demo of ApexHealth">
+                                    <i data-lucide="external-link"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-category="frontend">
+                        <div class="project-img-wrapper">
+                            <div class="project-placeholder p-gradient-2">
+                                <i data-lucide="bar-chart-2" class="placeholder-icon"></i>
+                                <span class="placeholder-text">CryptoPulse Dashboard</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Frontend Engineering</span>
+                            <h3 class="project-card-title">CryptoPulse Analytics</h3>
+                            <p class="project-description">
+                                Premium high-contrast cryptocurrency market visualizer featuring WebSocket connections, responsive financial charts, and dark-theme grid optimizations.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">Chart.js</span>
+                                <span class="tech-tag">WebSockets</span>
+                                <span class="tech-tag">Tailwind</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View CryptoPulse code on GitHub">
+                                    <i data-lucide="github"></i> Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Live Demo of CryptoPulse">
+                                    <i data-lucide="external-link"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-category="backend">
+                        <div class="project-img-wrapper">
+                            <div class="project-placeholder p-gradient-3">
+                                <i data-lucide="shield" class="placeholder-icon"></i>
+                                <span class="placeholder-text">Sentinel API Guard</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">Backend / Security</span>
+                            <h3 class="project-card-title">Sentinel Gatekeeper Security</h3>
+                            <p class="project-description">
+                                A high-performance, rate-limiting, and authentication proxy system utilizing OAuth2, JSON Web Tokens, and dynamic Redis keys to guard microservice clusters.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Redis</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">OAuth2</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="View Sentinel code on GitHub">
+                                    <i data-lucide="github"></i> Code
+                                </a>
+                                <a href="#" class="project-link" aria-label="View Live Demo of Sentinel">
+                                    <i data-lucide="external-link"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-box">
+                            <i data-lucide="award" class="cert-icon award-gold"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-name">AWS Certified Solutions Architect</h3>
+                            <p class="cert-issuer">Amazon Web Services (AWS)</p>
+                            <span class="cert-date">Issued Jan 2025 • Expires Jan 2028</span>
+                            <div class="cert-credential">
+                                <span>Credential ID: AWS-ASA-78923</span>
+                                <a href="https://aws.amazon.com/verification" class="cert-verify-link" target="_blank" rel="noopener" aria-label="Verify AWS Certification">
+                                    Verify <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-box">
+                            <i data-lucide="shield-check" class="cert-icon award-blue"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-name">Certified Kubernetes Administrator (CKA)</h3>
+                            <p class="cert-issuer">The Linux Foundation</p>
+                            <span class="cert-date">Issued Nov 2024 • Expires Nov 2027</span>
+                            <div class="cert-credential">
+                                <span>Credential ID: CKA-2490-1283</span>
+                                <a href="https://linuxfoundation.org/verify" class="cert-verify-link" target="_blank" rel="noopener" aria-label="Verify CKA Certification">
+                                    Verify <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-box">
+                            <i data-lucide="code-2" class="cert-icon award-purple"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3 class="cert-name">Meta Full-Stack Developer Professional Certificate</h3>
+                            <p class="cert-issuer">Meta / Coursera</p>
+                            <span class="cert-date">Issued Jul 2024 • No Expiration</span>
+                            <div class="cert-credential">
+                                <span>Credential ID: META-FS-9041B</span>
+                                <a href="https://coursera.org/verify" class="cert-verify-link" target="_blank" rel="noopener" aria-label="Verify Meta Certification">
+                                    Verify <i data-lucide="arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Start a Conversation</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Column -->
+                    <div class="contact-info-col">
+                        <h3>Let's create something exceptional together.</h3>
+                        <p class="contact-intro">
+                            Whether you have an upcoming project, a remote position available, or simply want to chat about dev topics, feel free to drop a message.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-item-card glass-card">
+                                <div class="contact-item-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span>Email Me</span>
+                                    <a href="mailto:alex@morgan.dev" class="contact-link">alex@morgan.dev</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-card glass-card">
+                                <div class="contact-item-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span>Location</span>
+                                    <p>San Francisco, CA (GMT-8)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Handles -->
+                        <div class="social-links-container">
+                            <h4>Connect with me on:</h4>
+                            <div class="social-links">
+                                <a href="https://github.com" class="social-btn" aria-label="GitHub Profile" target="_blank" rel="noopener">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="https://linkedin.com" class="social-btn" aria-label="LinkedIn Profile" target="_blank" rel="noopener">
+                                    <i data-lucide="linkedin"></i>
+                                </a>
+                                <a href="https://twitter.com" class="social-btn" aria-label="Twitter Profile" target="_blank" rel="noopener">
+                                    <i data-lucide="twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-col">
+                        <div class="glass-card contact-form-card">
+                            <form id="portfolio-contact-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="form-name">Your Name</label>
+                                        <div class="input-wrapper">
+                                            <i data-lucide="user" class="input-icon"></i>
+                                            <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                        </div>
+                                        <span class="error-msg" id="name-error">Please enter your name.</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="form-email">Email Address</label>
+                                        <div class="input-wrapper">
+                                            <i data-lucide="mail" class="input-icon"></i>
+                                            <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                                        </div>
+                                        <span class="error-msg" id="email-error">Please enter a valid email.</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="form-message">Message</label>
+                                        <div class="input-wrapper textarea-wrapper">
+                                            <i data-lucide="message-square" class="input-icon"></i>
+                                            <textarea id="form-message" name="message" rows="5" placeholder="Hi Alex, I'd like to collaborate..." required></textarea>
+                                        </div>
+                                        <span class="error-msg" id="message-error">Please type your message.</span>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-submit">
+                                    <span>Send Message</span>
+                                    <i data-lucide="send"></i>
+                                </button>
+                                
+                                <div id="form-status" class="form-status"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; <span id="current-year">2026</span> Alex Morgan. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Application Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
